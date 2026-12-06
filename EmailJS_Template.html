@@ -9,99 +9,55 @@
     <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
 </head>
 
-<body style="margin: 0; padding: 0; font-family: Arial, sans-serif; background-color: #f5f5f5;">
+<body style="margin: 0; padding: 20px; font-family: Arial, Helvetica, sans-serif; background-color: #ffffff;">
 
     <!-- Email Container -->
-    <table width="100%" cellpadding="0" cellspacing="0" style="background-color: #f5f5f5; padding: 20px 0;">
+    <table width="100%" cellpadding="0" cellspacing="0" style="max-width: 650px; margin: 0 auto;">
         <tr>
-            <td align="center">
+            <td>
 
-                <!-- Main Content Card -->
-                <table width="100%" cellpadding="0" cellspacing="0"
-                    style="max-width: 600px; background-color: #ffffff; border-radius: 10px; overflow: hidden; box-shadow: 0 2px 10px rgba(0,0,0,0.1);">
-
-                    <!-- Header -->
+                <!-- Header -->
+                <table width="100%" cellpadding="0" cellspacing="0" style="margin-bottom: 16px;">
                     <tr>
-                        <td
-                            style="background: linear-gradient(135deg, #f97316 0%, #ea580c 100%); padding: 30px 20px; text-align: center;">
-                            <h1 style="color: #ffffff; margin: 0; font-size: 24px; font-weight: bold;">🔧 New Service
-                                Request</h1>
+                        <td style="background-color: #ff6600; padding: 14px 18px; text-align: left;">
+                            <h1 style="color: #ffffff; margin: 0; font-size: 16px; font-weight: bold;">Repair India - New Call Lead</h1>
                         </td>
                     </tr>
+                </table>
 
-                    <!-- Body -->
+                <!-- Customer Details Table -->
+                <table width="100%" cellpadding="10" cellspacing="0" border="1"
+                    style="border-collapse: collapse; border-color: #333333; font-family: Arial, Helvetica, sans-serif; font-size: 14px; color: #333333;">
                     <tr>
-                        <td style="padding: 30px 20px;">
+                        <td>{{mobile}}</td>
+                    </tr>
+                    <tr>
+                        <td>{{product}}</td>
+                    </tr>
+                    <tr>
+                        <td>{{service_type}}</td>
+                    </tr>
+                    <tr>
+                        <td>{{brand}}</td>
+                    </tr>
+                    <tr>
+                        <td>{{address}}</td>
+                    </tr>
+                    <tr>
+                        <td>{{city}}</td>
+                    </tr>
+                </table>
 
-                            <p style="color: #666666; font-size: 16px; line-height: 1.6; margin-bottom: 25px;">
-                                You have received a new service booking from your website.
-                            </p>
-
-                            <!-- Customer Details Card -->
-                            <table width="100%" cellpadding="8" cellspacing="0" border="1"
-                                style="border-collapse: collapse; border-color: #333333; font-family: Arial, Helvetica, sans-serif; font-size: 14px; color: #333333;">
-                                <tr>
-                                    <td>{{mobile}}</td>
-                                </tr>
-                                <tr>
-                                    <td>{{category}}</td>
-                                </tr>
-                                <tr>
-                                    <td>{{product}}</td>
-                                </tr>
-                                <tr>
-                                    <td>{{service_type}}</td>
-                                </tr>
-                                <tr>
-                                    <td>{{brand}}</td>
-                                </tr>
-                                <tr>
-                                    <td>{{address}}</td>
-                                </tr>
-                                <tr>
-                                    <td>{{city}}</td>
-                                </tr>
-                            </table>
-
-                            <!-- Action Alert -->
-                            <!-- <table width="100%" cellpadding="0" cellspacing="0" style="background-color: #fef3c7; border-radius: 8px; margin-top: 20px;">
-                                <tr>
-                                    <td style="padding: 15px; text-align: center;">
-                                        <p style="margin: 0; color: #92400e; font-size: 14px; font-weight: bold;">
-                                            ⏰ ACTION REQUIRED: Contact customer within 5 minutes
-                                        </p>
-                                    </td>
-                                </tr>
-                            </table> -->
-
-                            <!-- Call Button -->
-                            <table width="100%" cellpadding="0" cellspacing="0" style="margin-top: 25px;">
-                                <tr>
-                                    <td align="center">
-                                        <a href="tel:{{mobile}}"
-                                            style="display: inline-block; background: linear-gradient(135deg, #f97316 0%, #ea580c 100%); color: #ffffff; text-decoration: none; padding: 15px 40px; border-radius: 8px; font-weight: bold; font-size: 16px;">
-                                            📞 Call {{mobile}}
-                                        </a>
-                                    </td>
-                                </tr>
-                            </table>
-
+                <!-- Call Button -->
+                <table width="100%" cellpadding="0" cellspacing="0" style="margin-top: 20px;">
+                    <tr>
+                        <td align="center">
+                            <a href="tel:{{mobile}}"
+                                style="display: inline-block; background-color: #ff6600; color: #ffffff; text-decoration: none; padding: 12px 32px; border-radius: 6px; font-weight: bold; font-size: 15px;">
+                                📞 Call {{mobile}}
+                            </a>
                         </td>
                     </tr>
-
-                    <!-- Footer -->
-                    <tr>
-                        <td
-                            style="background-color: #f9fafb; padding: 20px; text-align: center; border-top: 1px solid #e5e7eb;">
-                            <p style="margin: 0; color: #999999; font-size: 12px; line-height: 1.6;">
-                                🔧 <strong style="color: #f97316;">Repair India</strong> - Automated Lead
-                                Notification<br>
-                                Website: <a href="https://repairindia.in"
-                                    style="color: #f97316; text-decoration: none;">repairindia.in</a>
-                            </p>
-                        </td>
-                    </tr>
-
                 </table>
 
             </td>
